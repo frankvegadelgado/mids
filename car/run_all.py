@@ -47,6 +47,9 @@ SCRIPTS: dict[str, tuple[list[str], list[str]]] = {
     "car_bipartite": ([], ["--quick"]),
     "car_circle": ([], ["--quick"]),
     "car_cubic": ([], ["--quick"]),
+    "car_almost_tree": ([], ["--quick"]),
+    "car_sqrt_ratio": ([], ["--quick"]),
+    "car_sqrt_adversarial": ([], ["--quick"]),
     "car_split": ([], ["--quick"]),
     "car_ugc": ([], ["--quick"]),
 }

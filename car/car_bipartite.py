@@ -1,7 +1,7 @@
 """car/ bipartite study: how far is each Siriaisa strategy from the optimum on bipartite graphs?
 
 Counterpart, for the Minimum Independent Dominating Set (MIDS), of Salvador's
-car/car_bipartite.py. Siriaisa 0.0.8 (siriaisa/algorithm.py) runs the ensemble
+car/car_bipartite.py. Siriaisa 0.1.0 (siriaisa/algorithm.py) runs the ensemble
 c1..c18 (``final_candidates``): Salvador 0.1.4's seventeen strategies and
 Esperanza 0.1.6's phases adapted to independent domination, with forests (solved
 exactly by the linear-time tree DP) in place of Salvador's bipartite structures,

@@ -76,9 +76,9 @@
 <h2>Algorithms:</h2>
 <ol>
 <li>
-<p><strong>Siriaisa (version 0.0.9)</strong>:</p>
+<p><strong>Siriaisa (version 0.1.0)</strong>:</p>
 <ul>
-<li>An ensemble of eighteen strategies. Thirteen base strategies: spanning-tree peeling, the endpoints of a minimum maximal matching, a max-gain greedy, a star-forest reduction, Min-to-Min, a primal-dual method, BFS and DFS spanning forests, induced-forest layers, a forest core re-solved exactly, feedback-core peeling, the Caro-Wei minimum-degree greedy, and degree splitting at <code>floor(sqrt(n))</code>. Five improvers: a union re-prune, a weighted swap search, reduce-and-search with a forest large-neighbourhood search, consensus forcing, and a final refinement of every candidate.</li>
+<li>An ensemble of nineteen strategies. Fourteen base strategies: the certified almost-tree candidate <code>c0</code>, spanning-tree peeling, the endpoints of a minimum maximal matching, a max-gain greedy, a star-forest reduction, Min-to-Min, a primal-dual method, BFS and DFS spanning forests, induced-forest layers, a forest core re-solved exactly, feedback-core peeling, the Caro-Wei minimum-degree greedy, and degree splitting at <code>floor(sqrt(n))</code>. Five improvers: a union re-prune, a weighted swap search, reduce-and-search with a forest large-neighbourhood search, consensus forcing, and a final refinement of every candidate.</li>
 <li>Every exact subproblem is a forest, solved by a linear-time tree dynamic program, and every candidate is repaired into an independent dominating set.</li>
 <li>Always returns a verified independent dominating set, is optimal on forests, and runs in <code>O(n + m)</code> time for the default parameters.</li>
 </ul>
